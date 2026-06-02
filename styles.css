@@ -1,0 +1,75 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #05070d;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: hidden;
+}
+#camera {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  background: #05070d;
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  padding: 10px;
+}
+.overlay img {
+  width: min(96vw, 1320px);
+  max-height: 78vh;
+  object-fit: contain;
+  border-radius: 18px;
+  box-shadow: 0 0 38px rgba(0, 220, 255, 0.55), 0 22px 64px rgba(0,0,0,0.46);
+  border: 3px solid rgba(255,255,255,0.9);
+  background: rgba(255,255,255,0.94);
+  transform-origin: center center;
+  transition: transform 0.18s ease;
+}
+.panel {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  padding: 12px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.93);
+  box-shadow: 0 8px 26px rgba(0,0,0,0.35);
+  text-align: center;
+}
+.panel h1 {
+  margin: 0;
+  color: #1f2e8a;
+  font-size: clamp(24px, 5vw, 40px);
+}
+.panel p {
+  margin: 4px 0 10px;
+  color: #33384f;
+  font-size: clamp(14px, 3.4vw, 20px);
+  font-weight: bold;
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 14px;
+  background: #2d62b7;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+}
+button:active {
+  transform: scale(0.97);
+}

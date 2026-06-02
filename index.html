@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>RA: Ciudad química 3D</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <video id="camera" autoplay playsinline muted></video>
+
+  <main id="overlay" class="overlay">
+    <img id="arImage" src="ciudad-quimica-3d-v2.png" alt="Ciudad química 3D de la tabla periódica" />
+  </main>
+
+  <section class="panel">
+    <h1>Ciudad química 3D</h1>
+    <p>Filas = períodos · Columnas = grupos o familias</p>
+    <div class="buttons">
+      <button id="startBtn">Activar cámara</button>
+      <button id="zoomIn">Aumentar</button>
+      <button id="zoomOut">Reducir</button>
+      <button id="hideBtn">Mostrar/Ocultar</button>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
